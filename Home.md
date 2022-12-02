@@ -2,13 +2,19 @@
 
 <table align="center">
 <tr>
-<th><h4 align="center">Nombre</h4></th>
-<th><h4 align="center">Email</h4></th>
+<th><center>Nombre</center></th>
+<th><center>Email</center></th>
+</tr>
+<tr align="center">
+<td>Elisa Angulo</td>
+<td>e.angulov@uniandes.edu.co </td>
+</tr>
+<tr align="center">
+<td>David León</td>
+<td>da.vargasl1@uniandes.edu.co</td>
+</tr>
+<tr align="center">
+<td>Isai OLiva</td>
+<td>i.oliva@uniandes.edu.co</td>
 </tr>
 </table>
-| Nombre            | email |
-| -------------     | ------------- |
-| Elisa Angulo      | e.angulov@uniandes.edu.co  |
-| David León        | da.vargasl1@uniandes.edu.co  |
-| Camilo Barreiro   | c.barreiroh@uniandes.edu.co  |
-| Isaí Oliva        | i.oliva@uniandes.edu.co  |
