@@ -8,3 +8,4 @@
 ## Contras
 
 * Cuando se tiene varias imagenes por analizar puede ser un proceso largo, porque se debe codificar con javascript las pruebas de los escenarios, para poder ejecutar correctamente los analisis de las imagenes y encontrar diferencias para hacer regresión. 
+* Al estar basado en Puppeteer, su uso se limita a las pruebas automatizadas en los navegadores de Chrome.
